@@ -20,5 +20,5 @@ The syntax for a Time Change is as follows:<br>
 <p>
 With the current release, the Time Change feature is only being used to track the current Bar and Beat number in which the JACK transport is located, and as such only affects the verbose output of Bars and Beats.  It is possible that the Time Change element of the O2J file will be depreciated in future releases.
 <p>
-### Loop Start Points
-Any line starting with the $ indication symbol is a Loop Start Point.
+### Loop Start Marker
+Any line starting with the $ indication symbol is a Loop Start Marker.  The Loop Start Marker
