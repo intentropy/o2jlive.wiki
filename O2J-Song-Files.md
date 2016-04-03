@@ -14,7 +14,7 @@ An indication symbol is an ASCII symbol that occurs at the beginning of a line i
 Any line starting with the * indication symbol is a Time Change.  A Time Change indicates a change in tempo and time signature at any given frame.  The information passed after the indication symbol for a Time Change is frame number, tempo, time signature numerator, and time signature denominator.
 <br>
 The syntax for a Time Change is as follows:
-> *frame_number bpm time_signature_numerator time_signature_denominator
+*frame_number bpm time_signature_numerator time_signature_denominator
 <p>
 With the current release, the Time Change feature is only being used to track the current Bar and Beat number in which the JACK transport is located, and as such only affects the verbose output of Bars and Beats.  It is possible that the Time Change element of the O2J file will be depreciated in future releases.
 <p>
