@@ -1,6 +1,8 @@
 # O2J Song Files
 
-O2J song files are ASCII text files containing information how O2J Live will act as the JACK transport moves across a songs timeline.  This page is dedicated to the finer details on how syntax of the O2J song file works.  For easier creation/editing of O2J song files see [[O2J Writer| O2J Writer]]
+O2J song files are ASCII text files containing information how O2J Live will act as the JACK transport moves across a songs timeline.  
+<p>
+This page is dedicated to the finer details on how syntax of the O2J song file works.  For easier creation/editing of O2J song files see [[O2J Writer| O2J Writer]]
 <p>
 Passing an O2J song file into O2J Live as an argument will load Loop Start Markers, Loop -Jump Events, Time Changes, and OSC Message Send Events into O2J Live. 
 
