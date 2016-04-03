@@ -1,9 +1,13 @@
 ## o2jlive.conf
+The following is advice on how to configure O2J Live by editing the o2jlive.conf file.
 
 ### Property Prefixes
+A prefix attached to a property name dictates which program in the O2J suite the property pertains to.  All programs under O2J Live utilize the same configuration file.
+A configuration property works as such:
+>  prefix.property_name value
 
 ### Verbosity Settings 
-are set to 0 or 1 in order to deactivate or activate described verbosity
+Property names beginning with "verbose" pertain to verbosity settings. A value assigned to these properties can either be a 1 or a 0.  Assigning a 1 to any of these properties will turn on verbose output for that property.
 
 ###Jack Settings
 Jack Client settings set the tempo and time signature for basic mode. It also sets the amount of midi inputs and outputs for OSC to MIDI conversion; although, this feature is not yet implemented.
