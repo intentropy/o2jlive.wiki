@@ -10,7 +10,9 @@ A configuration property works as such:
 Property names beginning with "verbose" pertain to verbosity settings. A value assigned to these properties can either be a 1 or a 0.  Assigning a 1 to any of these properties will turn on verbose output for that property.
 
 ###Jack Settings
-Jack Client settings set the tempo and time signature for basic mode. It also sets the amount of midi inputs and outputs for OSC to MIDI conversion; although, this feature is not yet implemented.
+These settings dictate how the program interfaces as a Client for the JACK Audio Connection Kit.  
+Editing the values of midi_inport_total and midi_outport_total will set how many inputs and outputs are created for MIDI to OSC, and OSC to MIDI conversion (Not Yet Implemented)
+Editing the values of basic_mode_bpm will set the beats per minute in basic mode.  Editing the values of basic_mode_time_n and basic_mode_time_d will set the numerator and denominator of the time signature in basic mode. These are used for verbosely outputting the current Bar and Beat in which the JACK transport is located.
 
 ###Open Sound Control Settings
 OSC Client/Server settings are used to set up the listen port for o2jlive's OSC server. osc_server is used to define the addresses of 1 or more remote servers that o2jlive will create a client for. These clients are automatically given a server_id_number, starting from zero, based on the order that they are listed in the configuration file. These server_id_numbers are used to identify what remote server the o2jlive client uses to send OSC message send events.
