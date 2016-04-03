@@ -21,9 +21,15 @@ The syntax for a Time Change is as follows:<br>
 With the current release, the Time Change feature is only being used to track the current Bar and Beat number in which the JACK transport is located, and as such only affects the verbose output of Bars and Beats.  It is possible that the Time Change element of the O2J file will be depreciated in future releases.
 <p>
 ### Loop Start Marker
-Any line starting with the $ indication symbol is a Loop Start Marker.  The Loop Start Marker indicates the frame number that a loop will begin.  Loop Start Makers are automatically assigned a Loop Start Marker ID, as an unsigned integer, in the order they are listed in the O2J file, beginning with 0.
+Any line starting with the $ indication symbol is a Loop Start Marker.  A Loop Start Marker indicates the frame number that a loop will begin.  Loop Start Makers are automatically assigned a Loop Start Marker ID, as an unsigned integer, in the order they are listed in the O2J file, beginning with 0.
 <p>
 The syntax for a Loop Start Marker is as follows:<br>
 `$frame_number`
 <p> 
 ### Loop Jump Events
+Any line starting with the ! indication symbol is a Loop Jump Event.  A Loop Jump Event indicates the frame number in which the JACK transport will be sent to a specified Loop Start Marker, when the JACK transport reaches said frame number on a songs timeline.
+<p>
+The syntax for a Loop Jump Event is as follows:<br>
+`!frame_number loop_start_marker_id`
+<p>
+### OSC Message Send Events
