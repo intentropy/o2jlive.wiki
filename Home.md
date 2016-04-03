@@ -10,6 +10,7 @@
 
 
 ##Usage
-* Link here
+* [[Basic Mode|Basic Mode]]
+* [[O2J Song Files|O2J Song Files]]
 
 
