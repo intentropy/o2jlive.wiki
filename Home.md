@@ -6,7 +6,7 @@
 
 
 ##Configuration
-* Link here
+* [[Configuring with o2jlive.conf|o2jlive.conf]]
 
 
 ##Usage
