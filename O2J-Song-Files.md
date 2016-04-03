@@ -1,6 +1,10 @@
 # O2J Song Files
 
-Passing an O2J song file to O2J live as an argument will load [[Loop Start Markers|Loop Start Markers]], [[Loop Jump Events|Loop Jump Events]], [[Time Changes|Time Changes]], and [[OSC Message Send Events|OSC Message Send Events]], into the program. Files are ASCII text files. The first line of the file indicates the sample rate of the file. time changes: Lines beginning with '*', *frame_number tempo time_signature_numerator time_signature_denominator One time change must be declared at frame 0 to set initial time signature and tempo
+O2J song files are ASCII text files containing information how O2J Live will act as the JACK transport moves accross a songs timeline.
+<p>
+Passing an O2J song file into O2J Live as an argument will load [[Loop Start Markers|Loop Start Markers]], [[Loop Jump Events|Loop Jump Events]], [[Time Changes|Time Changes]], and [[OSC Message Send Events|OSC Message Send Events]] into O2J Live. 
+<p>
+The first line of the file indicates the sample rate of the file. time changes: Lines beginning with '*', *frame_number tempo time_signature_numerator time_signature_denominator One time change must be declared at frame 0 to set initial time signature and tempo
 
 loop start markers:  Lines beginning with '$', $frame_number
   these markers define the starting points for loops
