@@ -2,7 +2,7 @@
 
 O2J song files are ASCII text files containing information how O2J Live will act as the JACK transport moves across a songs timeline.
 <p>
-Passing an O2J song file into O2J Live as an argument will load [[Loop Start Markers|Loop Start Markers]], [[Loop Jump Events|Loop Jump Events]], [[Time Changes|O2J-Song-Files#Time-Changes]], and [[OSC Message Send Events|OSC Message Send Events]] into O2J Live. 
+Passing an O2J song file into O2J Live as an argument will load Loop Start Markers, Loop -Jump Events, Time Changes, and OSC Message Send Events into O2J Live. 
 
 ## File Structure and Syntax
 The first line of the file indicates the sample rate of the O2J file.  It is always one integer, and must be the same value as the sample rate for JACK.
@@ -11,4 +11,11 @@ The first line of the file indicates the sample rate of the O2J file.  It is alw
 An indication symbol is an ASCII symbol that occurs at the beginning of a line in an O2J file.  This symbol dictates how the rest of the line is interpreted by O2J Live.  The first piece of information after an indication symbol is always the frame number on the JACK timeline in which the information pertains.   
 <p>
 ### Time Changes
-Any line starting with the * symbol is a [[Time Change|Time Changes]].  A [[Time Change|Time Changes]] indicates a change in tempo and time signature at any given frame.  The information passed after
+Any line starting with the * indication symbol is a Time Change.  A Time Change indicates a change in tempo and time signature at any given frame.  The information passed after the indication symbol for a Time Change is frame number, tempo, time signature numerator, and time signature denominator.
+<br>
+The syntax for a Time Change is as follows:
+> *frame_number bpm time_signature_numerator time_signature_denominator
+<p>
+With the current release, the Time Change feature is only being used to track the current Bar and Beat number in which the JACK transport is located, and as such only affects the verbose output of Bars and Beats.  It is possible that the Time Change element of the O2J file will be depreciated in future releases.
+<p>
+### Loop Start Points
