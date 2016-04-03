@@ -33,3 +33,4 @@ The syntax for a Loop Jump Event is as follows:<br>
 `!frame_number loop_start_marker_id`
 <p>
 ### OSC Message Send Events
+Any line starting with the @ indication symbol is an OSC Message Send Event.  An OSC Message Send Event indicates the frame number in which any number of OSC messages can be sent to any remote OSC Server as defined in the [[configuration file|o2jlive.conf]].
