@@ -2,7 +2,7 @@
 
 O2J song files are ASCII text files containing information how O2J Live will act as the JACK transport moves across a songs timeline.  
 <p>
-This page is dedicated to the finer details on how the syntax of the O2J song file works.  For easier creation/editing of O2J song files see [[O2J Writer| O2J Writer]]
+This page is dedicated to the finer details on how the syntax of the O2J song file works.  For easier creation/editing of O2J song files see [[O2J Writer|O2J Writer]]
 <p>
 Passing an O2J song file into O2J Live as an argument will load Loop Start Markers, Loop -Jump Events, Time Changes, and OSC Message Send Events into O2J Live. 
 <p>
@@ -43,3 +43,7 @@ The syntax for an OSC Message Send Event is as follows:<br>
 /osc/path value00 value01 value03
 /foo/bar value04
 ```
+<p>
+### Indicating the end of file
+One final indication symbol is currently necessary to indicate the end of the O2J file.  It is the ~ symbol.  This was implemented as a bug fix with file loading, and may be removed in future releases.  Currently, programs such as [[O2J Writer|O2J Writer]] place a line at the end of the file that reads.
+`~END OF FILE~`
