@@ -5,7 +5,7 @@ O2J song files are ASCII text files containing information how O2J Live will act
 This page is dedicated to the finer details on how the syntax of the O2J song file works.  For easier creation/editing of O2J song files see [[O2J Writer| O2J Writer]]
 <p>
 Passing an O2J song file into O2J Live as an argument will load Loop Start Markers, Loop -Jump Events, Time Changes, and OSC Message Send Events into O2J Live. 
-
+<p>
 ## File Structure and Syntax
 The first line of the file indicates the sample rate of the O2J file.  It is always one integer, and must be the same value as the sample rate for JACK.
 <p>
@@ -21,4 +21,9 @@ The syntax for a Time Change is as follows:<br>
 With the current release, the Time Change feature is only being used to track the current Bar and Beat number in which the JACK transport is located, and as such only affects the verbose output of Bars and Beats.  It is possible that the Time Change element of the O2J file will be depreciated in future releases.
 <p>
 ### Loop Start Marker
-Any line starting with the $ indication symbol is a Loop Start Marker.  The Loop Start Marker
+Any line starting with the $ indication symbol is a Loop Start Marker.  The Loop Start Marker indicates the frame number that a loop will begin.  Loop Start Makers are automatically assigned a Loop Start Marker ID, as an unsigned integer, in the order they are listed in the O2J file, beginning with 0.
+<p>
+The syntax for a Loop Start Marker is as follows:<br>
+`$frame_number`
+<p> 
+### Loop Jump Events
