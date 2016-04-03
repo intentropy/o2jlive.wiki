@@ -2,7 +2,7 @@
 
 O2J song files are ASCII text files containing information how O2J Live will act as the JACK transport moves across a songs timeline.
 <p>
-Passing an O2J song file into O2J Live as an argument will load [[Loop Start Markers|Loop Start Markers]], [[Loop Jump Events|Loop Jump Events]], [[Time Changes|O2J-Song-Files###Time-Changes]], and [[OSC Message Send Events|OSC Message Send Events]] into O2J Live. 
+Passing an O2J song file into O2J Live as an argument will load [[Loop Start Markers|Loop Start Markers]], [[Loop Jump Events|Loop Jump Events]], [[Time Changes|O2J-Song-Files#Time-Changes]], and [[OSC Message Send Events|OSC Message Send Events]] into O2J Live. 
 
 ## File Structure and Syntax
 The first line of the file indicates the sample rate of the O2J file.  It is always one integer, and must be the same value as the sample rate for JACK.
