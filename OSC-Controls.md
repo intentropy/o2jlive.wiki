@@ -5,8 +5,7 @@ The primary means of controlling any program in the O2J suite is by use of Open 
 #### System controls
 * Exit O2J Live
   * /o2jlive/exit
-      * 0 = Do not exit
-      * 1 = exit
+      * 1 = Exit
 
 #### JACK Controls
 * Start stop and reset JACK transport
@@ -19,6 +18,11 @@ The primary means of controlling any program in the O2J suite is by use of Open 
   * /o2jlive/looping/jump.override 
     * int = ID of [[Loop Start Marker|O2J Song Files]] when the next [[Loop Jump Event|O2J Song Files]] occurs
 
-/o2jlive/looping/bypass.once 1 = continue on at end of current loop
+* Bypass the next [[Loop Jump Event|O2J Song Files]]
+  * /o2jlive/looping/bypass.once 
+    * 1 = Do not loop at next [[Loop Jump Event|O2J Song Files]]
 
-/02jlive/looping/bypass 0 = Do not bypass all loops 1 = Bypass all loops
+* Bypass all [[Loop Jump Events|O2J Song Files]]
+  * /02jlive/looping/bypass 
+    * 0 = Do not bypass [[Loops Jump Events|O2J Song Files]]
+    * 1 = Bypass all [[Loop Jump Events|O2J Song Files]]
