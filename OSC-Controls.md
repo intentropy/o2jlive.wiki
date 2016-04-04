@@ -3,9 +3,9 @@ The primary means of controlling any program in the O2J suite is by use of Open 
 
 ## O2J Live OSC Reference 
 #### System controls
-* Exit O2J Live
+* Exiting O2J Live program
   * /o2jlive/exit
-      * 1 = Exit
+      * 1 = Exit O2J Live
 
 #### JACK Controls
 * Start stop and reset JACK transport
