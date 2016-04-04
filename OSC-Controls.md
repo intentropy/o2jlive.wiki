@@ -15,9 +15,9 @@ The primary means of controlling any program in the O2J suite is by use of Open 
     * 1 = Start 
     * 2 = Return to frame 0
 
-* Override the next Loop Jump Event with a new Loop Start Marker ID
+* Override the next [[Loop Jump Event|O2J Song Files]] with a new [[Loop Start Marker ID|O2J Song Files]]
   * /o2jlive/looping/jump.override 
-    * int = ID of Loop Start Marker when the next Loop Jump Event occurs
+    * int = ID of [[Loop Start Marker|O2J Song Files]] when the next [[Loop Jump Event|O2J Song Files]] occurs
 
 /o2jlive/looping/bypass.once 1 = continue on at end of current loop
 
