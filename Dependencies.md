@@ -5,4 +5,4 @@
   * [Cython](http://cython.org/)
 * [JACK-Client](https://pypi.python.org/pypi/JACK-Client/)
   * [JACK](http://jackaudio.org/)
-  * [cifi](http://cffi.readthedocs.org/en/latest/)
+  * [cffi](http://cffi.readthedocs.org/en/latest/)
