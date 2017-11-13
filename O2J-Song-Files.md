@@ -1,4 +1,4 @@
-# O2J Song Files
+<h1> O2J Song Files </h1>
 
 O2J song files are ASCII text files containing information how O2J Live will act as the JACK transport moves across a songs timeline.  
 <p>
@@ -6,14 +6,17 @@ This page is dedicated to the finer details on how the syntax of the O2J song fi
 <p>
 Passing an O2J song file into O2J Live as an argument will load Loop Start Markers, Loop -Jump Events, Time Changes, and OSC Message Send Events into O2J Live. 
 <p>
-## File Structure and Syntax
+
+<h2> File Structure and Syntax </h2>
 The first line of the file indicates the sample rate of the O2J file.  It is always one integer, and must be the same value as the sample rate for JACK.
 <p>
-### Indication Symbols
+
+<h3> Indication Symbols </h3>
 An indication symbol is an ASCII symbol that occurs at the beginning of a line in an O2J file.  This symbol dictates how the rest of the line is interpreted by O2J Live.  The first piece of information after an indication symbol is always the frame number on the JACK timeline in which the information pertains.   
 <p>
-### Time Changes
-Any line starting with the * indication symbol is a Time Change.  A Time Change indicates a change in tempo and time signature at any given frame.  The information passed after the indication symbol for a Time Change is frame number, tempo, time signature numerator, and time signature denominator.
+
+<h3> Time Changes </h3>
+Any line starting with the indication symbol (asterrisk) is a Time Change.  A Time Change indicates a change in tempo and time signature at any given frame.  The information passed after the indication symbol for a Time Change is frame number, tempo, time signature numerator, and time signature denominator.
 <p>
 The syntax for a Time Change is as follows:<br>
 `*frame_number bpm time_signature_numerator time_signature_denominator`
