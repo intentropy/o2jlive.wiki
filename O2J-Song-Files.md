@@ -16,37 +16,55 @@ An indication symbol is an ASCII symbol that occurs at the beginning of a line i
 <p>
 
 <h3> Time Changes </h3>
-Any line starting with the indication symbol (asterrisk) is a Time Change.  A Time Change indicates a change in tempo and time signature at any given frame.  The information passed after the indication symbol for a Time Change is frame number, tempo, time signature numerator, and time signature denominator.
+Any line starting with the indication symbol (asterisk *) is a Time Change.  A Time Change indicates a change in tempo and time signature at any given frame.  The information passed after the indication symbol for a Time Change is frame number, tempo, time signature numerator, and time signature denominator.
 <p>
-The syntax for a Time Change is as follows:<br>
-`*frame_number bpm time_signature_numerator time_signature_denominator`
+The syntax for a Time Change is as follows:
+<p>
+
+<code>*frame_number bpm time_signature_numerator time_signature_denominator</code>
+
 <p>
 With the current release, the Time Change feature is only being used to track the current Bar and Beat number in which the JACK transport is located, and as such only affects the verbose output of Bars and Beats.  It is possible that the Time Change element of the O2J file will be depreciated in future releases.
 <p>
-### Loop Start Marker
-Any line starting with the $ indication symbol is a Loop Start Marker.  A Loop Start Marker indicates the frame number that a loop will begin.  Loop Start Makers are automatically assigned a Loop Start Marker ID, as an unsigned integer, in the order they are listed in the O2J file, beginning with 0.
+
+<h3> Loop Start Marker </h3>
+Any line starting with the indication symbol (dolar sign $) is a Loop Start Marker.  A Loop Start Marker indicates the frame number that a loop will begin.  Loop Start Makers are automatically assigned a Loop Start Marker ID, as an unsigned integer, in the order they are listed in the O2J file, beginning with 0.
 <p>
-The syntax for a Loop Start Marker is as follows:<br>
-`$frame_number`
+The syntax for a Loop Start Marker is as follows:
+<p>
+
+<code>$frame_number</code>
 <p> 
-### Loop Jump Events
-Any line starting with the ! indication symbol is a Loop Jump Event.  A Loop Jump Event indicates the frame number in which the JACK transport will be sent to a specified Loop Start Marker, when the JACK transport reaches said frame number on a songs timeline.
+
+<h3> Loop Jump Events </h3>
+Any line starting with the indication symbol (exclamation point !) is a Loop Jump Event.  A Loop Jump Event indicates the frame number in which the JACK transport will be sent to a specified Loop Start Marker, when the JACK transport reaches said frame number on a songs timeline.
 <p>
-The syntax for a Loop Jump Event is as follows:<br>
-`!frame_number loop_start_marker_id`
+The syntax for a Loop Jump Event is as follows:
 <p>
-### OSC Message Send Events
-Any line starting with the @ indication symbol is an OSC Message Send Event.  An OSC Message Send Event indicates the frame number in which any number of OSC messages can be sent to any remote OSC Server as defined in the [[configuration file|o2jlive.conf]].  
+
+<code>!frame_number loop_start_marker_id</code>
+<p>
+
+<h3> OSC Message Send Events </h3>
+Any line starting with the indication symbol (at symbol @) is an OSC Message Send Event.  An OSC Message Send Event indicates the frame number in which any number of OSC messages can be sent to any remote OSC Server as defined in the [[configuration file|o2jlive.conf]].  
 <p>
 Each subsequent line after an OSC Message Event is detected in the O2J file is loaded as an OSC message associated with said OSC Message Send Event.  O2J Live will continue loading OSC message lines until another indication symbol is detected (not including comments and white space).  Each OSC message can send up to eight values.
 <p>
-The syntax for an OSC Message Send Event is as follows:<br>
+The syntax for an OSC Message Send Event is as follows:
+<p>
+
 ```
-@frame_number osc_server_id
+@frame_number osc_server_id 
 /osc/path value00 value01 value03
 /foo/bar value04
 ```
+
 <p>
-### Indicating the end of file
+
+<h3> Indicating the end of file </h3>
 One final indication symbol is currently necessary to indicate the end of the O2J file.  It is the ~ symbol.  This was implemented as a bug fix with file loading, and may be removed in future releases.  Currently, programs such as [[O2J Writer|O2J Writer]] place a line at the end of the file that reads.
-`~END OF FILE~`
+<p>
+
+```
+~END OF FILE~
+```
